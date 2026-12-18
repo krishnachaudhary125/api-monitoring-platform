@@ -1,0 +1,62 @@
+
+# ==============================
+# Frontend - React / Vite
+# ==============================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ==============================
+# Backend - Java / Spring Boot
+# ==============================
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# ==============================
+# Python - FastAPI / ML Service
+# ==============================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# IDE settings
+# ==============================
+.idea/
+.vscode/
+*.iml
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.bak
